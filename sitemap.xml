@@ -20,4 +20,14 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://tures55.github.io/translator/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tures55.github.io/translator/en/"/>
   </url>
+  <url>
+    <loc>https://tures55.github.io/voice/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tures55.github.io/voice/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tures55.github.io/voice/en/"/>
+  </url>
+  <url>
+    <loc>https://tures55.github.io/voice/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tures55.github.io/voice/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tures55.github.io/voice/en/"/>
+  </url>
 </urlset>
