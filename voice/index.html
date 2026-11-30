@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="it" class="no3d">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tures55 Voice — i tuoi testi letti con la voce che scegli, gratis per Windows e Mac</title>
+<meta name="description" content="Programma gratuito per Windows e Mac: scrivi un testo, scegli una voce di riferimento e Tures55 Voice lo legge con quella voce. Più motori di sintesi vocale in una finestra sola, tutto sul tuo computer.">
+<link rel="canonical" href="https://tures55.github.io/voice/">
+<link rel="alternate" hreflang="it" href="https://tures55.github.io/voice/">
+<link rel="alternate" hreflang="en" href="https://tures55.github.io/voice/en/">
+<link rel="alternate" hreflang="x-default" href="https://tures55.github.io/voice/en/">
+<meta name="theme-color" content="#07080a">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/icona-192.png">
+<link rel="apple-touch-icon" href="assets/img/icona-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tures55 Voice">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Tures55 Voice — i tuoi testi letti con la voce che scegli, gratis per Windows e Mac">
+<meta property="og:description" content="Programma gratuito per Windows e Mac: scrivi un testo, scegli una voce di riferimento e Tures55 Voice lo legge con quella voce. Più motori di sintesi vocale in una finestra sola, tutto sul tuo computer.">
+<meta property="og:url" content="https://tures55.github.io/voice/">
+<meta property="og:image" content="https://tures55.github.io/voice/assets/img/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+  (function () { try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches && document.createElement('canvas').getContext('webgl2')) document.documentElement.className = 'js3d'; } catch (e) {} })();
+</script>
+<link rel="stylesheet" href="assets/css/sito.css?v=mx3thrpw">
+<link rel="stylesheet" href="assets/css/traduttore.css?v=mx3thrpw">
+<link rel="stylesheet" href="assets/css/voce.css?v=mx3thrpw">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" crossorigin>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Tures55 Voice",
+  "operatingSystem": "Windows 10, Windows 11, macOS (Apple silicon)",
+  "applicationCategory": "MultimediaApplication",
+  "softwareVersion": "0.1.0",
+  "description": "Programma gratuito per Windows e Mac: scrivi un testo, scegli una voce di riferimento e Tures55 Voice lo legge con quella voce. Più motori di sintesi vocale in una finestra sola, tutto sul tuo computer.",
+  "url": "https://tures55.github.io/voice/",
+  "downloadUrl": "https://github.com/Tures55/tures55-voice-windows/releases/latest/download/Tures55-Voice-Setup.exe",
+  "image": "https://tures55.github.io/voice/assets/img/anteprima.jpg",
+  "screenshot": "https://tures55.github.io/voice/assets/img/programma.webp",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "author": { "@type": "Person", "name": "Salvo Caruso", "alternateName": "Tures55" }
+}
+</script>
+</head>
+<body>
+<a class="salta" href="#pannelli">Vai al contenuto</a>
+<canvas id="scena" aria-hidden="true"></canvas>
+<div class="velo" aria-hidden="true"></div>
+
+<header class="testata">
+  <a class="marchio" href="#inizio" data-vai="0"><img src="assets/img/icona-192.png" alt="" width="30" height="30"><span>Tures55 Voice</span></a>
+  <div class="testata-destra">
+    <nav class="lingue" aria-label="Lingua">
+      <a href="./" hreflang="it" lang="it" aria-current="page">IT</a>
+      <a href="en/" hreflang="en" lang="en" >EN</a>
+    </nav>
+    <a class="sostieni-testata" href="https://buymeacoffee.com/tures1955" rel="noopener" target="_blank" data-goatcounter-click="voice-sostieni-it" data-goatcounter-title="Voice: sostieni"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg><span>Sostieni</span></a>
+    <a class="pulsante piccolo testata-scarica" href="#scarica" data-vai="7">Scarica</a>
+  </div>
+</header>
+
+<main>
+  <section id="inizio" class="tappa eroe" data-tappa="0">
+    <div class="testo">
+      <p class="occhiello">Gratuito · Windows 10 e 11 · Mac con chip Apple · tutto sul tuo computer</p>
+      <h1>Scrivi il testo.<br>Lo legge la voce che scegli.</h1>
+      <p class="sotto">Tures55 Voice prende un breve audio di una voce e legge i tuoi testi con quel timbro. Scegli tra più motori di sintesi vocale, tutti nella stessa finestra.</p>
+      <div class="azioni"><a class="pulsante" href="https://github.com/Tures55/tures55-voice-windows/releases/latest/download/Tures55-Voice-Setup.exe" data-goatcounter-click="voice-scarica-win-it" data-goatcounter-title="Voice: scarica Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica per Windows</a><a class="pulsante" href="https://github.com/Tures55/tures55-voice-windows/releases/latest/download/Tures55-Voice-Mac.dmg" data-goatcounter-click="voice-scarica-mac-it" data-goatcounter-title="Voice: scarica Mac"><svg class="mela" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3.5c-.9.1-2 .7-2.6 1.5-.6.7-1 1.7-.9 2.7 1 .1 2-.5 2.6-1.3.6-.8 1-1.8.9-2.9zM17.6 12.6c0-2 1.6-2.9 1.7-3-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.4 2 2.5 2 1 0 1.4-.7 2.6-.7s1.5.7 2.6.6c1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3z"/></svg>Scarica per Mac</a><a class="pulsante stella" href="https://github.com/Tures55/tures55-voice-windows" rel="noopener" target="_blank" title="Metti una stella su GitHub: è gratis e aiuta altri a trovare Tures55 Voice" data-goatcounter-click="voice-stella-it" data-goatcounter-title="Voice: stella"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>Stella su GitHub</a></div>
+      <p class="meta">Versione <span data-versione>0.1.0</span> · installatore da <span data-peso>127</span> MB, poi i motori che scegli · senza permessi di amministratore</p>
+    </div>
+    <figure class="foto foto-eroe"><img src="assets/img/programma.webp" alt="La finestra di Tures55 Voice: a sinistra la voce di riferimento, al centro il motore, a destra il testo diviso in blocchi con la parola che si illumina" width="1600" height="822"></figure>
+  </section>
+
+  <section id="pannelli" class="tappa due" data-tappa="1">
+    <div class="testo">
+      <p class="occhiello">Come funziona</p>
+      <h2>Tre riquadri, da sinistra a destra.</h2>
+      <ol class="passi"><li><strong>La voce.</strong> Carichi un breve audio della voce da imitare e scrivi le parole che dice.</li><li><strong>Il motore.</strong> Scegli il motore di sintesi vocale che fa il lavoro. Si cambia con un clic.</li><li><strong>Il testo.</strong> Scrivi o incolla il testo, premi «Genera» e ascolti: la parola che si sente si illumina.</li></ol>
+      <p>Il testo lungo si divide da solo in blocchi: ognuno si può rifare, bloccare col lucchetto o affidare a un altro motore.</p>
+    </div>
+    <div class="vista"><figure class="foto"><img src="assets/img/testo.webp" alt="Il riquadro del testo: i blocchi, il pulsante Genera e la parola che si illumina mentre si ascolta" width="1170" height="1325" loading="lazy"></figure></div>
+  </section>
+
+  <section id="voce" class="tappa due inversa" data-tappa="2">
+    <div class="testo">
+      <p class="occhiello">La voce di riferimento</p>
+      <h2>Bastano pochi secondi di voce.</h2>
+      <p>Un audio pulito di 5-15 secondi, una persona sola che parla, senza musica. Il programma ne copia il timbro e lo usa per leggere tutto il testo.</p>
+      <ul class="punti"><li><strong>Velocità e formanti</strong> per ritoccare la voce, con l'ascolto prima di confermare</li><li><strong>Voci tue o con permesso:</strong> usa solo voci di chi ti ha dato il consenso</li></ul>
+    </div>
+    <div class="vista"><figure class="foto"><img src="assets/img/voce.webp" alt="Il riquadro della voce di riferimento con il file caricato e le sue parole" width="1200" height="828" loading="lazy"></figure></div>
+  </section>
+
+  <section id="motori" class="tappa due" data-tappa="3">
+    <div class="testo">
+      <p class="occhiello">I motori</p>
+      <h2>Più motori, una finestra sola.</h2>
+      <p>Ogni motore ha il suo carattere. Il programma li scarica e li accende da solo, nella cartella che scegli tu, e prima di scaricarli ti mostra la loro licenza.</p>
+      <div class="elenchi motori">
+        <div class="con-voce"><h3>Su Windows</h3><ul><li><strong>Drama 3</strong> — il consigliato: il più fedele alla punteggiatura e all'espressione</li><li><strong>OmniVoice</strong> — voce clonata, molte lingue</li><li><strong>Reverb</strong> — leggerissimo e velocissimo</li><li><strong>ZONOS3</strong> — basta il suono della voce, senza trascrizione</li></ul></div>
+        <div><h3>Sul Mac</h3><ul><li><strong>Reverb</strong></li><li><strong>OmniVoice</strong></li></ul></div>
+      </div>
+      <p class="nota">Alcuni motori sono solo per uso non commerciale: lo trovi scritto accanto a ciascuno, prima di scaricarlo.</p>
+    </div>
+    <div class="vista"><figure class="foto foto-alta"><img src="assets/img/it_motori.webp" alt="La finestra dei motori: per ognuno la descrizione, lo spazio, la licenza e il pulsante Scarica" width="1240" height="1900" loading="lazy"></figure></div>
+  </section>
+
+  <section id="privato" class="tappa larga" data-tappa="4">
+    <div class="testo">
+      <p class="occhiello">Privato</p>
+      <h2>Testi e voci restano a casa tua.</h2>
+      <p>I motori lavorano dentro il tuo computer. Internet serve solo per scaricarli la prima volta e per gli aggiornamenti.</p>
+    </div>
+    <ul class="conti"><li><strong>0</strong><span>testi mandati su internet</span></li><li><strong>0</strong><span>account da creare</span></li><li><strong>4</strong><span>motori su Windows, 2 sul Mac</span></li></ul>
+  </section>
+
+  <section id="storico" class="tappa due inversa" data-tappa="5">
+    <div class="testo">
+      <p class="occhiello">Ritrova tutto</p>
+      <h2>Ogni audio resta a portata di mano.</h2>
+      <p>Il pannello «Audio generati» tiene tutte le voci che hai fatto: le riascolti, le tagli, le scarichi in FLAC, WAV o MP3. Il progetto si salva in un file, e il FLAC si porta dentro il progetto con cui è nato.</p>
+    </div>
+    <div class="vista"><figure class="foto"><img src="assets/img/storico.webp" alt="Il pannello Audio generati con la forma d'onda della voce" width="1600" height="900" loading="lazy"></figure></div>
+  </section>
+
+  <section id="serve" class="tappa larga" data-tappa="6">
+    <div class="testo">
+      <p class="occhiello">Cosa serve</p>
+      <h2>Il computer giusto.</h2>
+      <ul class="punti"><li><strong>Windows 10 o 11</strong> con una scheda video NVIDIA (da 2 GB liberi per Reverb e ZONOS3, circa 8 GB per Drama 3)</li><li><strong>Mac con chip Apple</strong> (M1 o più nuovo) con almeno 8 GB di memoria; 16 GB per OmniVoice</li><li><strong>Spazio sul disco</strong> per i motori: da 2 a 25 GB ciascuno, anche su un altro disco</li><li><strong>Internet al primo avvio</strong>: il programma scarica da solo Python e i motori che scegli</li></ul>
+    </div>
+  </section>
+
+  <section id="scarica" class="tappa due" data-tappa="7">
+    <div class="testo">
+      <p class="occhiello">Scarica</p>
+      <h2>Installalo in pochi passi.</h2>
+      <ol class="passi"><li><strong>Windows:</strong> scarica <code>Tures55-Voice-Setup.exe</code> e aprilo. Se Windows mostra «Windows ha protetto il PC», clicca «Ulteriori informazioni» e poi «Esegui comunque».</li><li><strong>Mac:</strong> scarica <code>Tures55-Voice-Mac.dmg</code>, aprilo e trascina Tures55 Voice in Applicazioni. La prima volta: tasto destro sul programma → «Apri» → «Apri».</li><li><strong>Primo avvio:</strong> scegli la cartella e il motore. Il programma scarica tutto da solo, poi su Windows si aggiorna da solo.</li></ol>
+      <div class="azioni"><a class="pulsante" href="https://github.com/Tures55/tures55-voice-windows/releases/latest/download/Tures55-Voice-Setup.exe" data-goatcounter-click="voice-scarica-win-it" data-goatcounter-title="Voice: scarica Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica per Windows</a><a class="pulsante" href="https://github.com/Tures55/tures55-voice-windows/releases/latest/download/Tures55-Voice-Mac.dmg" data-goatcounter-click="voice-scarica-mac-it" data-goatcounter-title="Voice: scarica Mac"><svg class="mela" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3.5c-.9.1-2 .7-2.6 1.5-.6.7-1 1.7-.9 2.7 1 .1 2-.5 2.6-1.3.6-.8 1-1.8.9-2.9zM17.6 12.6c0-2 1.6-2.9 1.7-3-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.4 2 2.5 2 1 0 1.4-.7 2.6-.7s1.5.7 2.6.6c1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3z"/></svg>Scarica per Mac</a><a class="pulsante stella" href="https://github.com/Tures55/tures55-voice-windows" rel="noopener" target="_blank" title="Metti una stella su GitHub: è gratis e aiuta altri a trovare Tures55 Voice" data-goatcounter-click="voice-stella-it" data-goatcounter-title="Voice: stella"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>Stella su GitHub</a></div>
+      <p class="rimandi"><a class="collegamento" href="#video">Guarda la guida in video →</a><a class="collegamento" href="https://github.com/Tures55/tures55-voice-windows/releases" rel="noopener">Tutte le versioni su GitHub →</a></p>
+      <p class="meta">Versione <span data-versione>0.1.0</span> · installatore da <span data-peso>127</span> MB, poi i motori che scegli · senza permessi di amministratore</p>
+    </div>
+    <div class="vista due-foto"><figure class="foto"><img src="assets/img/it_primo.webp" alt="Il benvenuto del primo avvio con la scelta della cartella" width="1120" height="1120" loading="lazy"></figure><figure class="foto piccola"><img src="assets/img/mac_primo.webp" alt="Il primo avvio sul Mac" width="570" height="590" loading="lazy"></figure></div>
+  </section>
+
+  <section id="video" class="blocco video">
+    <div class="colonna">
+      <p class="occhiello">Guarda come funziona</p>
+      <h2>La guida in video, in poco più di 4 minuti</h2>
+      <p class="video-testo">Dall'installazione alla prima voce generata, un passo alla volta.</p>
+      <div class="video-cornice">
+        <button type="button" class="video-avvia" data-yt="s2FTqN07yHs" aria-label="Guarda la guida in video">
+          <img src="assets/img/video_it.jpg" alt="" width="1280" height="720" loading="lazy">
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        </button>
+      </div>
+      <p class="video-sotto video-lingue"><span>In altre lingue:</span><a class="collegamento video-lingua" href="https://youtu.be/s2FTqN07yHs" data-yt="s2FTqN07yHs" lang="it" aria-current="true">Italiano</a><a class="collegamento video-lingua" href="https://youtu.be/Y8jzV_W330g" data-yt="Y8jzV_W330g" lang="en">English</a><a class="collegamento video-lingua" href="https://youtu.be/DV9BYiMNJAo" data-yt="DV9BYiMNJAo" lang="es">Español</a><a class="collegamento video-lingua" href="https://youtu.be/ICYUCa6As_8" data-yt="ICYUCa6As_8" lang="fr">Français</a><a class="collegamento video-lingua" href="https://youtu.be/--x-l6GH6To" data-yt="--x-l6GH6To" lang="de">Deutsch</a><a class="collegamento video-lingua" href="https://youtu.be/I7Hc1YSOu4k" data-yt="I7Hc1YSOu4k" lang="pt">Português</a></p>
+      <p class="video-sotto"><span>Il video si carica da YouTube solo quando premi play.</span></p>
+    </div>
+  </section>
+
+  <section id="sostenitori" class="blocco sostenitori">
+    <div class="colonna">
+      <p class="occhiello">Sostenitori</p>
+      <h2>Gratuito per tutti.</h2>
+      <p>Tures55 Voice è gratuito, senza limiti e senza funzioni bloccate. Se ti è utile, una donazione è il modo più bello per dire grazie e aiutarlo a crescere: chi dona riceve il codice sorgente completo, per uso personale, e il codice sostenitore che spegne l'invito alla donazione (lo stesso del Tures55 Dock).</p>
+      <a class="pulsante cuore" href="https://buymeacoffee.com/tures1955" rel="noopener" target="_blank" data-goatcounter-click="voice-sostieni-it" data-goatcounter-title="Voice: sostieni"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>Offrimi un caffè</a>
+    </div>
+  </section>
+
+  <section id="domande" class="blocco domande"><div class="colonna"><h2>Domande</h2><div class="faq"><details><summary>È davvero gratis?</summary><p>Sì, per uso personale, senza limiti. Alcuni motori hanno una licenza propria (per esempio solo uso non commerciale): il programma la mostra prima di scaricarli.</p></details><details><summary>Che audio serve come voce di riferimento?</summary><p>Una persona sola che parla, chiara, senza musica e senza rumori, per 5-15 secondi. Per quasi tutti i motori servono anche le parole esatte che dice.</p></details><details><summary>Posso usare la voce di qualcun altro?</summary><p>Solo con il suo permesso. Usa la tua voce o voci di chi ti ha dato il consenso.</p></details><details><summary>Funziona senza scheda video NVIDIA?</summary><p>Su Windows serve una scheda NVIDIA. Sul Mac il programma usa la scheda video del chip Apple.</p></details><details><summary>Le scritte del programma in che lingua sono?</summary><p>Italiano e inglese.</p></details></div></div></section>
+</main>
+
+<footer class="piede">
+  <span>© 2026 Salvo Caruso (Tures55)</span><span>Gratuito per uso personale</span>
+  <a href="https://github.com/Tures55/tures55-voice-windows" rel="noopener">GitHub</a>
+  <a href="https://buymeacoffee.com/tures1955" rel="noopener" target="_blank" class="piede-cuore">♥ Sostieni</a>
+  <a href="https://tures55.github.io/">Tures55 Dock</a>
+  <a href="https://tures55.github.io/translator/">Tures55 Translator</a>
+</footer>
+
+<nav class="dock-nav" aria-label="Sezioni">
+  <a href="#inizio" data-vai="0" data-nome="Inizio"><span class="t55">55</span></a>
+  <span class="dock-stacco" aria-hidden="true"></span>
+  <a href="#pannelli" data-vai="1" data-nome="Come funziona"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h5v14H3zM10 5h4v14h-4zM16 5h5v14h-5z"/></svg><span class="sr">Come funziona</span></a>
+  <a href="#voce" data-vai="2" data-nome="La voce"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg><span class="sr">La voce</span></a>
+  <a href="#motori" data-vai="3" data-nome="I motori"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10v4"/></svg><span class="sr">I motori</span></a>
+  <a href="#privato" data-vai="4" data-nome="Privato"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg><span class="sr">Privato</span></a>
+  <a href="#storico" data-vai="5" data-nome="Ritrova tutto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="sr">Ritrova tutto</span></a>
+  <a href="#serve" data-vai="6" data-nome="Cosa serve"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM4 14h16M9 20h6"/></svg><span class="sr">Cosa serve</span></a>
+  <span class="dock-stacco" aria-hidden="true"></span>
+  <a href="#scarica" data-vai="7" data-nome="Scarica" class="nav-scarica"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="sr">Scarica</span></a>
+  <a href="#video" data-nome="Video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span class="sr">Video</span></a>
+  <a href="https://buymeacoffee.com/tures1955" rel="noopener" target="_blank" data-nome="Sostieni" class="nav-cuore"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg><span class="sr">Sostieni</span></a>
+</nav>
+
+<script type="module" src="assets/js/voce.js?v=mx3thrpw"></script>
+<script>
+document.querySelectorAll('.video-avvia').forEach((b) => b.addEventListener('click', () => {
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0&cc_load_policy=0';
+  f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+  b.replaceWith(f); f.focus();
+}));
+document.querySelectorAll('.video-lingua').forEach((a) => a.addEventListener('click', (e) => {
+  e.preventDefault();
+  const c = document.querySelector('.video-cornice'), f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&rel=0';
+  f.title = a.textContent; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+  c.replaceChildren(f); f.focus();
+  document.querySelectorAll('.video-lingua').forEach((x) => x.removeAttribute('aria-current')); a.setAttribute('aria-current', 'true');
+}));
+</script>
+<!-- GoatCounter: conta visite e clic, senza cookie -->
+<script data-goatcounter="https://tures55.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

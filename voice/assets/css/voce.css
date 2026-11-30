@@ -1,0 +1,12 @@
+/* Tures55 Voice: piccole aggiunte allo stile del Translator */
+.eroe { grid-template-rows: auto auto; }
+.foto-eroe { max-width: 1180px; width: 100%; margin: 0 auto; }
+.foto-eroe img, .foto img { display: block; width: 100%; height: auto; }
+.foto-alta { max-height: 78vh; overflow: hidden; }
+.elenchi.motori { margin-top: 18px; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+.elenchi.motori li { line-height: 1.45; }
+.due-foto { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: end; }
+.video-lingue { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; }
+.video-lingue .collegamento[aria-current] { text-decoration: underline; text-underline-offset: 4px; }
+.pulsante svg.mela { fill: currentColor; stroke: none; }
+@media (max-width: 1000px) { .elenchi.motori, .due-foto { grid-template-columns: minmax(0, 1fr); } }
